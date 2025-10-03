@@ -28,9 +28,13 @@
 	</scm>
 	<properties>
 		<java.version>11</java.version>
+
+        <!-- Versão do spring cloud -->
 		<spring-cloud.version>2020.0.4</spring-cloud.version>
 	</properties>
 	<dependencies>
+
+        <!-- eureka server -->
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-netflix-eureka-server</artifactId>
@@ -44,6 +48,8 @@
 	</dependencies>
 	<dependencyManagement>
 		<dependencies>
+
+            <!-- Gerenciador de controle de versões do spring cloud-->
 			<dependency>
 				<groupId>org.springframework.cloud</groupId>
 				<artifactId>spring-cloud-dependencies</artifactId>
